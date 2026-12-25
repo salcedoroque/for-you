@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A Christmas Letter for You</title>
+<meta name="claude:search" content="An interactive Christmas love letter. An animated Merry Christmas greeting leads to a red envelope that opens into a formal letter while snow falls, then write your own names and message.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital@0;1&family=Kalam:wght@300;700&family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<button id="intro" aria-label="Merry Christmas. Tap to continue">
+  <span class="big" aria-hidden="true"><span id="w1">Merry</span><span id="w2">Christmas</span></span>
+  <span>Tap to continue</span>
+</button>
+<div class="lights" aria-hidden="true"></div>
+<button class="act" id="music" aria-pressed="false">Play music</button>
+<main>
+<h1>Merry Christmas, my love</h1>
+
+<section id="gift">
+  <button id="box" aria-label="Open your gift"><i class="base"></i><i class="lid"></i></button>
+  <p>You have a gift. Tap to open it</p>
+</section>
+
+<section id="scene" hidden>
+  <div class="stage" aria-hidden="true">
+    <div class="sleigh">🦌🦌🛷🎅</div>
+    <div class="tree">
+      <span style="left:45%;top:-1.2rem;font-size:2rem">⭐</span>
+      <div></div><div></div><div></div><div></div>
+      <span style="left:42%;top:25%">🔴</span><span style="left:58%;top:45%;animation-delay:.4s">🟡</span><span style="left:28%;top:62%;animation-delay:.7s">🔵</span><span style="left:62%;top:68%;animation-delay:.2s">🔴</span>
+    </div>
+    <span class="man" style="left:4%">⛄</span><span class="man" style="right:4%;animation-delay:.4s">🎁</span>
+  </div>
+  <p>May your Christmas be bright and full of love.</p>
+  <button class="act" id="next">Read your letter</button>
+</section>
+
+<section id="cover" hidden>
+  <button id="env" aria-label="Open your letter"><span class="flap"></span><span class="seal">♥</span></button>
+  <p>Tap the envelope to open your letter</p>
+</section>
+
+<section id="letter" hidden>
+  <div class="paper">
+    <div class="head">A Christmas Letter</div>
+    <p class="date" id="date"></p>
+    <div>Dear <span id="to"></span>,</div><br>
+    <div id="body" aria-live="polite"></div>
+    <p class="sign">With all my love,<br><span id="from"></span></p>
+  </div>
+  
+  <button class="act" id="close">Close letter</button>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
